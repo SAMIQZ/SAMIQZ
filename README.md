@@ -85,6 +85,15 @@
 
 ---
 
+🔍 Cover6 First Watch – Odapeeka Investigation
+
+📅 Nov 2026  · 🔗 github.com/SAMIQZ/cover6-first-watch-odapeeka
+حققت في هجوم Ransomware وهمي باستخدام **Splunk** و **Wireshark**.  
+وثّقت سلسلة الهجوم كاملة من مرحلة الاستطلاع إلى تسريب البيانات مع تقارير مبنية على الأدلة.  
+تدربت على مهارات الـ SOC الحقيقية: تحليل السجلات، تحليل الشبكات، وتوثيق الحوادث..
+
+---
+
 ## 🛡️ &nbsp;Blue Team Arsenal
 
 <div align="center">
