@@ -1,3 +1,4 @@
+<meta name="google-site-verification" content="rDQv59mw5S_UNlVk_DCV_-ZCJzXniQp3OdVssXPynQk" />
 <!-- ═══════════════════════════════════════════════════════════════ -->
 <!--         🛡️  SAMI QASEM · BLUE TEAM DEFENDER  🛡️               -->
 <!-- ═══════════════════════════════════════════════════════════════ -->
