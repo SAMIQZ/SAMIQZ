@@ -39,8 +39,8 @@
 └─$ cat identity.yml
 
   Name:        Sami Qasem
-  Role:        Junior Cybersecurity Professional
-  Target:      SOC Tier 1 Analyst
+  Role:        Cybersecurity Professional
+  Target:      SOC Analyst
   Focus:       Security Operations · Threat Detection · Incident Response
   Education:   B.Sc. Communication — Syrian Virtual University (2026)
   Location:    Damascus, Syria
@@ -48,7 +48,7 @@
   Mission:     "Defend. Detect. Respond. Repeat."
 ```
 
-🛡️ Junior Cybersecurity Professional متخصص في عمليات الأمن وكشف التهديدات. بنيتُ وضبطتُ بيئات SIEM، حللتُ برمجيات خبيثة، وتدرّبتُ على فرز التنبيهات ومراجعة السجلات في مختبر منزلي. أبحث عن دور SOC Tier 1 Analyst لتطبيق مهارات الكشف والمراقبة في بيئة تشغيلية حقيقية.
+🛡️ Cybersecurity Professional متخصص في عمليات الأمن وكشف التهديدات. بنيتُ وضبطتُ بيئات SIEM، حللتُ برمجيات خبيثة، وتدرّبتُ على فرز التنبيهات ومراجعة السجلات في مختبر منزلي. أبحث عن دور SOC Tier 1 Analyst لتطبيق مهارات الكشف والمراقبة في بيئة تشغيلية حقيقية.
 
 ---
 
